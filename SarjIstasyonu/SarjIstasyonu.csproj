@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="15.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003" DefaultTargets="Build">
+  <Import Project="$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props" Condition="Exists('$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props')" />
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProjectGuid>{ECB36809-911F-4B69-B586-FBCADAA51D4D}</ProjectGuid>
+    <OutputType>WinExe</OutputType>
+    <RootNamespace>SarjIstasyonu</RootNamespace>
+    <AssemblyName>SarjIstasyonu</AssemblyName>
+    <TargetFrameworkVersion>v4.8</TargetFrameworkVersion>
+    <FileAlignment>512</FileAlignment>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="System" />
+    <Reference Include="System.Core" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Drawing" />
+    <Reference Include="System.Windows.Forms" />
+    <Reference Include="System.Xml" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="Program.cs" />
+    <Compile Include="Arac.cs" />
+    <Compile Include="SarjUnitesi.cs" />
+    <Compile Include="SarjIslemi.cs" />
+    <Compile Include="IKayit.cs" />
+    <Compile Include="Istasyon.cs" />
+    <Compile Include="KayitDosyasi.cs" />
+    <Compile Include="AnaForm.cs"><SubType>Form</SubType></Compile>
+    <Compile Include="AnaForm.Designer.cs"><DependentUpon>AnaForm.cs</DependentUpon></Compile>
+    <Compile Include="AracFormu.cs"><SubType>Form</SubType></Compile>
+    <Compile Include="AracFormu.Designer.cs"><DependentUpon>AracFormu.cs</DependentUpon></Compile>
+    <Compile Include="UniteFormu.cs"><SubType>Form</SubType></Compile>
+    <Compile Include="UniteFormu.Designer.cs"><DependentUpon>UniteFormu.cs</DependentUpon></Compile>
+    <None Include="App.config" />
+    <None Include="SinifDiyagrami.cd" />
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+</Project>
